@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitGuia — Emagrecimento e Ganho de Massa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container topbar__content">
+      <span class="badge">Guia prático</span>
+      <span class="muted">Nutrição • Treino • Hábitos • Consistência</span>
+      <button class="btn btn--ghost" id="toggleTheme" aria-label="Alternar tema">🌙/☀️</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="inicio">
+    <div class="container header__grid">
+      <div class="header__text">
+        <h1>Emagrecimento e ganho de massa: o que realmente funciona</h1>
+        <p class="lead">
+          Um site completo com explicações simples, estratégias, treinos base e um plano semanal.
+          Nada de milagre — só o que dá resultado de verdade.
+        </p>
+
+        <div class="ctaRow">
+          <a class="btn btn--primary" href="#objetivos">Escolher meu objetivo</a>
+          <a class="btn btn--secondary" href="#calculadora">Ver calculadoras</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <span class="stat__num">4</span>
+            <span class="stat__label">Pilares</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">12+</span>
+            <span class="stat__label">Seções</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">1</span>
+            <span class="stat__label">Plano semanal</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header__card">
+        <div class="card">
+          <h3>Checklist rápido (comece hoje)</h3>
+          <ul class="checklist">
+            <li>✅ Durma 7–9h (se possível)</li>
+            <li>✅ Beba água ao longo do dia</li>
+            <li>✅ Proteína em 2–4 refeições</li>
+            <li>✅ Treino com progressão</li>
+            <li>✅ Passos diários (caminhada)</li>
+          </ul>
+          <p class="muted small">
+            *Conteúdo educativo. Se você tem condições médicas, procure um profissional.
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Nav -->
+  <nav class="nav" aria-label="Navegação principal">
+    <div class="container nav__content">
+      <a class="logo" href="#inicio">Fit<span>Guia</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menu">☰</button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#objetivos">Objetivos</a></li>
+        <li><a href="#fundamentos">Fundamentos</a></li>
+        <li><a href="#nutricao">Nutrição</a></li>
+        <li><a href="#treino">Treino</a></li>
+        <li><a href="#habitos">Hábitos</a></li>
+        <li><a href="#plano">Plano semanal</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#calculadora">Calculadoras</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Objetivos -->
+    <section class="section" id="objetivos">
+      <div class="container">
+        <div class="section__head">
+          <h2>Escolha seu objetivo</h2>
+          <p class="muted">
+            Emagrecer e ganhar massa usam os mesmos fundamentos — o que muda é o foco no controle de calorias
+            e na estratégia de treino/nutrição.
+          </p>
+        </div>
+
+        <div class="grid cards">
+          <article class="card card--highlight">
+            <h3>Emagrecimento</h3>
+            <p>
+              O objetivo é reduzir gordura corporal mantendo (ou até aumentando) massa muscular.
+              A base é déficit calórico + treino de força + passos.
+            </p>
+            <ul class="bullets">
+              <li>Déficit leve a moderado</li>
+              <li>Proteína alta</li>
+              <li>Treino de força 3–5x/sem</li>
+              <li>Caminhada/atividade diária</li>
+            </ul>
+            <a class="btn btn--primary" href="#nutricao">Ver nutrição</a>
+          </article>
+
+          <article class="card">
+            <h3>Ganho de massa</h3>
+            <p>
+              O objetivo é aumentar músculo com o mínimo de gordura possível.
+              A base é superávit leve + progressão no treino + descanso.
+            </p>
+            <ul class="bullets">
+              <li>Superávit controlado</li>
+              <li>Proteína adequada</li>
+              <li>Progressão de carga/reps</li>
+              <li>Recuperação e sono</li>
+            </ul>
+            <a class="btn btn--secondary" href="#treino">Ver treino</a>
+          </article>
+
+          <article class="card">
+            <h3>Recomposição</h3>
+            <p>
+              Para iniciantes e quem voltou a treinar: dá para perder gordura e ganhar músculo ao mesmo tempo,
+              com dieta bem feita e treino consistente.
+            </p>
+            <ul class="bullets">
+              <li>Calorias perto da manutenção</li>
+              <li>Proteína alta</li>
+              <li>Treino bem estruturado</li>
+              <li>Paciência (é mais lento)</li>
+            </ul>
+            <a class="btn btn--ghost" href="#fundamentos">Entender fundamentos</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fundamentos -->
+    <section class="section section--alt" id="fundamentos">
+      <div class="container">
+        <div class="section__head">
+          <h2>Fundamentos (sem complicar)</h2>
+          <p class="muted">
+            O corpo muda com consistência. Não é “detox”, não é “segredo”, não é “atalho”.
+          </p>
+        </div>
+
+        <div class="grid two">
+          <div class="card">
+            <h3>1) Calorias mandam no peso</h3>
+            <p>
+              Se você consome menos energia do que gasta, tende a perder peso. Se consome mais, tende a ganhar.
+              A qualidade da comida e a proteína definem *como* seu corpo responde.
+            </p>
+            <div class="callout">
+              <strong>Dica:</strong> ajuste devagar. Mudanças grandes demais costumam falhar.
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>2) Proteína protege músculo</h3>
+            <p>
+              Proteína ajuda na saciedade e na manutenção/ganho de massa muscular. Combine com treino de força.
+            </p>
+            <div class="callout">
+              <strong>Meta comum:</strong> 1,6 a 2,2 g/kg/dia (varia por pessoa).
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>3) Treino de força molda o corpo</h3>
+            <p>
+              Musculação (ou calistenia bem feita) melhora composição corporal: mais músculo, menos gordura relativa.
+            </p>
+            <div class="callout">
+              <strong>Regra:</strong> progrida aos poucos (carga, repetições ou séries).
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>4) Hábitos sustentam resultados</h3>
+            <p>
+              Sono, estresse, rotina e ambiente (o que tem na sua casa) influenciam muito.
+              O “plano perfeito” perde pro “plano possível”.
+            </p>
+            <div class="callout">
+              <strong>Melhor estratégia:</strong> simples, repetível e flexível.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nutrição -->
+    <section class="section" id="nutricao">
+      <div class="container">
+        <div class="section__head">
+          <h2>Nutrição na prática</h2>
+          <p class="muted">
+            Você não precisa cortar tudo. Precisa de um plano que você aguente manter.
+          </p>
+        </div>
+
+        <div class="grid two">
+          <article class="card">
+            <h3>Emagrecer: estratégia simples</h3>
+            <ol class="steps">
+              <li><strong>Controle porções</strong> (prato base)</li>
+              <li><strong>Proteína</strong> em todas as refeições</li>
+              <li><strong>Fibra</strong> (salada, legumes, feijão, frutas)</li>
+              <li><strong>Gorduras</strong> sem exagero</li>
+              <li><strong>Consistência</strong> no fim de semana</li>
+            </ol>
+
+            <div class="miniGrid">
+              <div class="mini">
+                <h4>Prato base</h4>
+                <p class="small muted">½ vegetais • ¼ proteína • ¼ carbo</p>
+              </div>
+              <div class="mini">
+                <h4>Atalhos</h4>
+                <p class="small muted">iogurte + fruta • sanduíche proteico • omelete</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Ganho de massa: estratégia simples</h3>
+            <ol class="steps">
+              <li><strong>Superávit leve</strong> (mais 200–300 kcal)</li>
+              <li><strong>Carbo</strong> para treinar pesado</li>
+              <li><strong>Proteína</strong> adequada</li>
+              <li><strong>Gorduras</strong> para hormônios/saciedade</li>
+              <li><strong>Monitorar</strong> peso e medidas</li>
+            </ol>
+
+            <div class="miniGrid">
+              <div class="mini">
+                <h4>Pré-treino</h4>
+                <p class="small muted">carbo + proteína leve</p>
+              </div>
+              <div class="mini">
+                <h4>Pós-treino</h4>
+                <p class="small muted">proteína + carbo (prato normal)</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="card mt">
+          <h3>Ideias de refeições (exemplos)</h3>
+          <div class="grid three">
+            <div class="pillCard">
+              <h4>Café da manhã</h4>
+              <ul>
+                <li>Ovos + pão + fruta</li>
+                <li>Iogurte + aveia + banana</li>
+                <li>Vitamina (leite/iogurte + fruta + aveia)</li>
+              </ul>
+            </div>
+            <div class="pillCard">
+              <h4>Almoço/Janta</h4>
+              <ul>
+                <li>Arroz + feijão + frango + salada</li>
+                <li>Carne moída + batata + legumes</li>
+                <li>Macarrão + atum + vegetais</li>
+              </ul>
+            </div>
+            <div class="pillCard">
+              <h4>Lanches</h4>
+              <ul>
+                <li>Sanduíche com proteína</li>
+                <li>Fruta + castanhas (porção pequena)</li>
+                <li>Queijo/atum + bolacha de arroz</li>
+              </ul>
+            </div>
+          </div>
+          <p class="small muted">
+            Ajuste conforme alergias, orçamento e preferências. O básico bem feito funciona.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Treino -->
+    <section class="section section--alt" id="treino">
+      <div class="container">
+        <div class="section__head">
+          <h2>Treino para emagrecer e para hipertrofia</h2>
+          <p class="muted">
+            A musculação é o coração do processo. Cardio pode ajudar, mas não substitui força.
+          </p>
+        </div>
+
+        <div class="grid two">
+          <article class="card">
+            <h3>Princípios de hipertrofia</h3>
+            <ul class="bullets">
+              <li><strong>Progressão:</strong> tente melhorar 1 coisa por semana</li>
+              <li><strong>Volume:</strong> 10–20 séries por músculo/semana (média)</li>
+              <li><strong>Intensidade:</strong> chegue perto da falha com boa técnica</li>
+              <li><strong>Recuperação:</strong> descanso e sono</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Cardio e passos (emagrecimento)</h3>
+            <ul class="bullets">
+              <li>Use caminhada como “arma secreta”</li>
+              <li>Cardio moderado 2–4x/sem (opcional)</li>
+              <li>Sem exagero: o treino de força ainda é prioridade</li>
+              <li>Escolha o que você consegue manter</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="card mt">
+          <h3>Treino base (3 dias na semana — corpo todo)</h3>
+          <p class="muted small">Exemplo para iniciantes/intermediários. Ajuste cargas com segurança.</p>
+
+          <div class="tableWrap">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Dia</th>
+                  <th>Exercícios</th>
+                  <th>Séries x Reps</th>
+                  <th>Descanso</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>A</td>
+                  <td>Agachamento • Supino • Remada • Abdômen</td>
+                  <td>3x8–12</td>
+                  <td>60–120s</td>
+                </tr>
+                <tr>
+                  <td>B</td>
+                  <td>Terra/RDL • Desenvolvimento • Puxada • Panturrilha</td>
+                  <td>3x8–12</td>
+                  <td>60–120s</td>
+                </tr>
+                <tr>
+                  <td>C</td>
+                  <td>Leg press • Inclinado • Remada baixa • Bíceps/Tríceps</td>
+                  <td>3x10–15</td>
+                  <td>60–120s</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout">
+            <strong>Progressão simples:</strong> quando bater o topo das reps em todas as séries, aumente um pouco a carga.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hábitos -->
+    <section class="section" id="habitos">
+      <div class="container">
+        <div class="section__head">
+          <h2>Hábitos que aceleram (e hábitos que atrapalham)</h2>
+          <p class="muted">
+            A “vida real” decide o resultado. Organize seu ambiente para facilitar.
+          </p>
+        </div>
+
+        <div class="grid two">
+          <div class="card">
+            <h3>O que ajuda</h3>
+            <ul class="checks">
+              <li>Preparar 1–2 refeições base</li>
+              <li>Comprar proteína + vegetais + carbo simples</li>
+              <li>Ter lanches práticos (iogurte, fruta, atum)</li>
+              <li>Treinar em dias fixos</li>
+              <li>Andar mais (escadas, pequenas caminhadas)</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>O que atrapalha</h3>
+            <ul class="xlist">
+              <li>Pular refeições e “compensar” à noite</li>
+              <li>Beber calorias sem perceber (refrigerante/sucos)</li>
+              <li>Finais de semana sem controle</li>
+              <li>Treinar aleatoriamente</li>
+              <li>Dormir muito pouco</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plano semanal -->
+    <section class="section section--alt" id="plano">
+      <div class="container">
+        <div class="section__head">
+          <h2>Plano semanal (exemplo pronto)</h2>
+          <p class="muted">
+            Você pode adaptar ao seu ritmo. O importante é bater o mínimo toda semana.
+          </p>
+        </div>
+
+        <div class="grid two">
+          <div class="card">
+            <h3>Semana “Emagrecimento”</h3>
+            <ul class="plan">
+              <li><strong>Seg:</strong> Treino A + 20 min caminhada</li>
+              <li><strong>Ter:</strong> Caminhada 30–45 min</li>
+              <li><strong>Qua:</strong> Treino B</li>
+              <li><strong>Qui:</strong> Passos + mobilidade 10 min</li>
+              <li><strong>Sex:</strong> Treino C + 15 min caminhada</li>
+              <li><strong>Sáb:</strong> Atividade leve (bike, futebol, etc.)</li>
+              <li><strong>Dom:</strong> Descanso + preparar a semana</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Semana “Ganho de massa”</h3>
+            <ul class="plan">
+              <li><strong>Seg:</strong> Treino A</li>
+              <li><strong>Ter:</strong> Descanso ativo (passos)</li>
+              <li><strong>Qua:</strong> Treino B</li>
+              <li><strong>Qui:</strong> Descanso + alongamento leve</li>
+              <li><strong>Sex:</strong> Treino C</li>
+              <li><strong>Sáb:</strong> Opcional: braço/ombro leve ou cardio curto</li>
+              <li><strong>Dom:</strong> Descanso e foco no sono</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card mt">
+          <h3>Como acompanhar progresso</h3>
+          <div class="grid three">
+            <div class="pillCard">
+              <h4>Peso</h4>
+              <p class="small muted">média semanal (não só um dia)</p>
+            </div>
+            <div class="pillCard">
+              <h4>Medidas</h4>
+              <p class="small muted">cintura, quadril, braço (mensal)</p>
+            </div>
+            <div class="pillCard">
+              <h4>Força</h4>
+              <p class="small muted">carga/reps subindo = bom sinal</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculadora -->
+    <section class="section" id="calculadora">
+      <div class="container">
+        <div class="section__head">
+          <h2>Calculadoras (estimativas)</h2>
+          <p class="muted">
+            Coloque seus dados e veja uma sugestão inicial. Depois, ajuste conforme resultado real.
+          </p>
+        </div>
+
+        <div class="grid two">
+          <div class="card">
+            <h3>Calculadora de calorias (bem simples)</h3>
+            <form class="form" id="calorieForm">
+              <div class="field">
+                <label for="peso">Peso (kg)</label>
+                <input id="peso" type="number" min="30" max="250" step="0.1" placeholder="Ex.: 78" required />
+              </div>
+              <div class="field">
+                <label for="altura">Altura (cm)</label>
+                <input id="altura" type="number" min="120" max="220" step="1" placeholder="Ex.: 175" required />
+              </div>
+              <div class="field">
+                <label for="idade">Idade</label>
+                <input id="idade" type="number" min="10" max="90" step="1" placeholder="Ex.: 24" required />
+              </div>
+              <div class="field">
+                <label for="sexo">Sexo</label>
+                <select id="sexo" required>
+                  <option value="masc">Masculino</option>
+                  <option value="fem">Feminino</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="atividade">Nível de atividade</label>
+                <select id="atividade" required>
+                  <option value="1.2">Sedentário</option>
+                  <option value="1.375">Leve (1–3x/sem)</option>
+                  <option value="1.55">Moderado (3–5x/sem)</option>
+                  <option value="1.725">Alto (6–7x/sem)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="objetivoCalc">Objetivo</label>
+                <select id="objetivoCalc" required>
+                  <option value="cut">Emagrecer</option>
+                  <option value="maint">Manutenção</option>
+                  <option value="bulk">Ganhar massa</option>
+                </select>
+              </div>
+
+              <button class="btn btn--primary" type="submit">Calcular</button>
+            </form>
+
+            <div class="result" id="calorieResult" aria-live="polite">
+              Preencha e clique em <strong>Calcular</strong>.
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Calculadora de proteína</h3>
+            <form class="form" id="proteinForm">
+              <div class="field">
+                <label for="pesoProt">Peso (kg)</label>
+                <input id="pesoProt" type="number" min="30" max="250" step="0.1" placeholder="Ex.: 78" required />
+              </div>
+              <div class="field">
+                <label for="perfil">Perfil</label>
+                <select id="perfil" required>
+                  <option value="1.6">Normal/ativo (1,6 g/kg)</option>
+                  <option value="1.8">Emagrecimento (1,8 g/kg)</option>
+                  <option value="2.0">Ganho de massa (2,0 g/kg)</option>
+                  <option value="2.2">Muito ativo (2,2 g/kg)</option>
+                </select>
+              </div>
+              <button class="btn btn--secondary" type="submit">Calcular proteína</button>
+            </form>
+
+            <div class="result" id="proteinResult" aria-live="polite">
+              Preencha e clique em <strong>Calcular proteína</strong>.
+            </div>
+
+            <div class="callout mtSmall">
+              <strong>Observação:</strong> isso é uma estimativa educacional. Ajuste conforme tolerância, saúde e orientação profissional.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section__head">
+          <h2>FAQ</h2>
+          <p class="muted">Respostas rápidas para dúvidas comuns.</p>
+        </div>
+
+        <div class="accordion">
+          <details class="acc">
+            <summary>Preciso cortar carbo para emagrecer?</summary>
+            <p>
+              Não. Carboidrato não é vilão. Você emagrece com déficit calórico. Carbo pode até ajudar a treinar bem.
+              O que importa é o total e a qualidade geral da dieta.
+            </p>
+          </details>
+
+          <details class="acc">
+            <summary>Posso ganhar massa e emagrecer ao mesmo tempo?</summary>
+            <p>
+              Em muitos casos sim (principalmente iniciantes, quem voltou a treinar e quem tem gordura para perder).
+              Mas é mais lento que focar em apenas um objetivo por vez.
+            </p>
+          </details>
+
+          <details class="acc">
+            <summary>Quanto tempo para ver resultado?</summary>
+            <p>
+              Em 2–4 semanas você já nota mudança em energia/força e roupas. Mudança visível maior costuma vir em 8–12+ semanas,
+              dependendo do ponto de partida.
+            </p>
+          </details>
+
+          <details class="acc">
+            <summary>Cardio atrapalha o ganho de massa?</summary>
+            <p>
+              Cardio excessivo pode atrapalhar recuperação, mas cardio moderado (e passos) normalmente ajuda na saúde e condicionamento.
+              A chave é não roubar energia do treino de força.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="section" id="final">
+      <div class="container">
+        <div class="finalCard">
+          <h2>Pronto pra começar?</h2>
+          <p class="muted">
+            Escolha um objetivo, mantenha o básico por 4 semanas e ajuste com base no progresso.
+            O “segredo” é repetir o simples.
+          </p>
+          <div class="ctaRow">
+            <a class="btn btn--primary" href="#plano">Pegar o plano semanal</a>
+            <a class="btn btn--secondary" href="#inicio">Voltar ao topo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <div class="logo logo--footer">Fit<span>Guia</span></div>
+        <p class="muted small">
+          Conteúdo educativo. Para orientações individuais, procure nutricionista e educador físico.
+        </p>
+      </div>
+      <div>
+        <h4>Seções</h4>
+        <ul class="footerLinks">
+          <li><a href="#objetivos">Objetivos</a></li>
+          <li><a href="#nutricao">Nutrição</a></li>
+          <li><a href="#treino">Treino</a></li>
+          <li><a href="#calculadora">Calculadoras</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Extras</h4>
+        <ul class="footerLinks">
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#habitos">Hábitos</a></li>
+          <li><a href="#plano">Plano semanal</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span class="small muted">© 2026 FitGuia — feito no VS Code</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
